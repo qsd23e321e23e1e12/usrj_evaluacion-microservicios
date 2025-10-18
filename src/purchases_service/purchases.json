@@ -100,5 +100,11 @@
         "user_id": 1,
         "product_id": 3,
         "timestamp": "2025-10-18T04:46:14.630782"
+    },
+    {
+        "id": 18,
+        "user_id": 1,
+        "product_id": 3,
+        "timestamp": "2025-10-18T04:54:20.021281"
     }
 ]
