@@ -62,6 +62,7 @@ Descripción: Frontend del microservicio.
                 <div class="user-card">
                     <p><strong>ID:</strong> {{ user.id }}</p>
                     <p><strong>Nombre:</strong> {{ user.name }}</p>
+                    <p><strong>Compras:</strong> {{ user.purchased_products }}</p>
                 </div>
             {% endfor %}
         {% else %}
