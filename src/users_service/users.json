@@ -18,6 +18,7 @@
             3,
             3,
             3,
+            3,
             3
         ]
     },
@@ -148,6 +149,11 @@
     },
     {
         "id": 27,
+        "name": "Carlos",
+        "purchased_products": []
+    },
+    {
+        "id": 28,
         "name": "Carlos",
         "purchased_products": []
     }
